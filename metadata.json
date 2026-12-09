@@ -1,0 +1,6 @@
+{
+  "name": "CHẠM GU – Thời Trang Nữ Minimalist & Korean Chic",
+  "description": "Chạm phong cách – Chạm chất riêng. Thương hiệu thời trang nữ trẻ trung, hiện đại, nữ tính và thanh lịch dành cho nàng 18–28 tuổi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
