@@ -1,6 +1,8 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { Check } from 'lucide-react';
-import { INITIAL_REVIEWS, PRODUCTS } from '.products';
+
+import { INITIAL_REVIEWS, PRODUCTS } from './products';
+
 import {
   AppRoute,
   CartItem,
@@ -9,23 +11,25 @@ import {
   ProductColor,
   ProductReview,
   SizeCode,
-} from '.shop';
-import { trackMarketingEvent, updateDocumentSEO } from '.tracking';
-import { AccountModal } from '.AccountModal';
-import { CartDrawer } from '.CartDrawer';
-import { FloatingContact } from '.FloatingContact';
-import { Footer } from '.Footer';
-import { Header } from '.Header';
-import { SearchModal } from '.SearchModal';
-import { WelcomeDiscountModal } from '.WelcomeDiscountModal';
-import { AboutPage } from '.AboutPage';
-import { CheckoutPage } from '.CheckoutPage';
-import { CollectionsPage } from '.CollectionsPage';
-import { ContactPage } from '.ContactPage';
-import { HomePage } from '.HomePage';
-import { ProductDetailPage } from '.ProductDetailPage';
-import { ShopPage } from '.ShopPage';
+} from './shop';
 
+import { trackMarketingEvent, updateDocumentSEO } from './tracking';
+
+import { AccountModal } from './AccountModal';
+import { CartDrawer } from './CartDrawer';
+import { FloatingContact } from './FloatingContact';
+import { Footer } from './Footer';
+import { Header } from './Header';
+import { SearchModal } from './SearchModal';
+import { WelcomeDiscountModal } from './WelcomeDiscountModal';
+
+import { AboutPage } from './AboutPage';
+import { CheckoutPage } from './CheckoutPage';
+import { CollectionsPage } from './CollectionsPage';
+import { ContactPage } from './ContactPage';
+import { HomePage } from './HomePage';
+import { ProductDetailPage } from './ProductDetailPage';
+import { ShopPage } from './ShopPage';
 const STORAGE_KEYS = {
   cart: 'chamgu_cart_v1',
   wishlist: 'chamgu_wishlist_v1',
