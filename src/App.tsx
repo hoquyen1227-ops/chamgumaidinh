@@ -10,23 +10,23 @@ import {
   ProductColor,
   ProductReview,
   SizeCode,
-} from './shop';
+} from './types/shop';
 
-import { trackMarketingEvent, updateDocumentSEO } from './tracking';
+import { trackMarketingEvent, updateDocumentSEO } from './utils/tracking';
 
 import { AccountModal } from './components/AccountModal';
-import { CartDrawer } from './CartDrawer';
-import { FloatingContact } from './FloatingContact';
-import { Footer } from './Footer';
+import { CartDrawer } from './components/CartDrawer';
+import { FloatingContact } from './components/FloatingContact';
+import { Footer } from './components/Footer';
 import { Header } from './components/Header';
-import { SearchModal } from './SearchModal';
+import { SearchModal } from './components//SearchModal';
 import { WelcomeDiscountModal } from './WelcomeDiscountModal';
 
 import { AboutPage } from './pages/AboutPage';
 import { CheckoutPage } from './CheckoutPage';
 import { CollectionsPage } from './CollectionsPage';
 import { ContactPage } from './ContactPage';
-import { HomePage } from './HomePage';
+import { HomePage } from './pages//HomePage';
 import { ProductDetailPage } from './ProductDetailPage';
 import { ShopPage } from './pages/ShopPage';
 
