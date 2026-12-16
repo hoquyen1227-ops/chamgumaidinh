@@ -19,7 +19,7 @@ import { AccountModal } from './components/AccountModal';
 import { CartDrawer } from './CartDrawer';
 import { FloatingContact } from './FloatingContact';
 import { Footer } from './Footer';
-import { Header } from './Header';
+import { Header } from './components/Header';
 import { SearchModal } from './SearchModal';
 import { WelcomeDiscountModal } from './WelcomeDiscountModal';
 
