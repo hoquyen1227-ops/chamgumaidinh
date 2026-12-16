@@ -1,12 +1,12 @@
 import { CollectionInfo, LookbookOutfit, Product, ProductReview, SizeCode } from '../types/shop';
 
 export const IMAGES = {
-  hero: '/publich/images/hero_cham_gu_campaign_1796146593134.jpg',
-  aoNu: '/publich/images/product_ao_nu_editorial_1796146593065.jpg',
-  quanNu: '/publich/images/product_quan_nu_editorial_1796146593088.jpg',
-  chanVay: '/publich/images/product_chan_vay_editorial_1796146593753.jpg',
-  damNu: '/publich/images/product_dam_nu_editorial_1796146595436.jpg',
-  lookbook: '/publich/images/collection_cham_gu_lookbook_1796146595639.jpg',
+  hero: '/images/hero_cham_gu_campaign_1796146593134.jpg',
+  aoNu: '/images/product_ao_nu_editorial_1796146593065.jpg',
+  quanNu: '/images/product_quan_nu_editorial_1796146593088.jpg',
+  chanVay: '/images/product_chan_vay_editorial_1796146593753.jpg',
+  damNu: '/images/product_dam_nu_editorial_1796146595436.jpg',
+  lookbook: '/images/collection_cham_gu_lookbook_1796146595639.jpg',
 };
 
 export const COLOR_PALETTE_OPTIONS = [
