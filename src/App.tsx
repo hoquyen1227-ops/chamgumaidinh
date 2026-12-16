@@ -20,14 +20,14 @@ import { FloatingContact } from './components/FloatingContact';
 import { Footer } from './components/Footer';
 import { Header } from './components/Header';
 import { SearchModal } from './components//SearchModal';
-import { WelcomeDiscountModal } from './WelcomeDiscountModal';
+import { WelcomeDiscountModal } from './components/WelcomeDiscountModal';
 
 import { AboutPage } from './pages/AboutPage';
-import { CheckoutPage } from './CheckoutPage';
-import { CollectionsPage } from './CollectionsPage';
-import { ContactPage } from './ContactPage';
-import { HomePage } from './pages//HomePage';
-import { ProductDetailPage } from './ProductDetailPage';
+import { CheckoutPage } from './pages/CheckoutPage';
+import { CollectionsPage } from './pages/CollectionsPage';
+import { ContactPage } from './pages/ContactPage';
+import { HomePage } from './pages/HomePage';
+import { ProductDetailPage } from './pages/ProductDetailPage';
 import { ShopPage } from './pages/ShopPage';
 
 const STORAGE_KEYS = {
