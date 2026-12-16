@@ -2,7 +2,7 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { Check } from 'lucide-react';
 
-import { INITIAL_REVIEWS, PRODUCTS } from './src/data/products';
+import { INITIAL_REVIEWS, PRODUCTS } from './data/products';
 import {
   AppRoute,
   CartItem,
@@ -15,7 +15,7 @@ import {
 
 import { trackMarketingEvent, updateDocumentSEO } from './tracking';
 
-import { AccountModal } from '/src/components/AccountModal';
+import { AccountModal } from './components/AccountModal';
 import { CartDrawer } from './CartDrawer';
 import { FloatingContact } from './FloatingContact';
 import { Footer } from './Footer';
@@ -23,7 +23,7 @@ import { Header } from './Header';
 import { SearchModal } from './SearchModal';
 import { WelcomeDiscountModal } from './WelcomeDiscountModal';
 
-import { AboutPage } from '.src/pages/AboutPage.tsx';
+import { AboutPage } from './pages/AboutPage';
 import { CheckoutPage } from './CheckoutPage';
 import { CollectionsPage } from './CollectionsPage';
 import { ContactPage } from './ContactPage';
